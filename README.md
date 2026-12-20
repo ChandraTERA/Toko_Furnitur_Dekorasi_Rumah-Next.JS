@@ -1,4 +1,4 @@
-# Furniro — Furniture E-commerce Template
+# Furniro — Furniture E-commerce 
 
 Furniro is a clean, modern furniture store template built with [Next.js](https://nextjs.org),
 [Hummingbird React](https://react.hbui.dev) and [Tailwind CSS](https://tailwindcss.com).
